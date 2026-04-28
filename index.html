@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator Hukum Ohm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Kalkulator Hukum Ohm ⚡</h1>
+
+    <div class="triangle">
+        <div class="top">V</div>
+        <div class="left">I</div>
+        <div class="right">R</div>
+    </div>
+
+    <div class="form">
+        <input type="number" id="volt" placeholder="Tegangan (V)">
+        <input type="number" id="arus" placeholder="Arus (I)">
+        <input type="number" id="resistansi" placeholder="Hambatan (R)">
+
+        <button onclick="hitung()">Hitung</button>
+    </div>
+
+    <h2 id="hasil"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
